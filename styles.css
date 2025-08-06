@@ -34,29 +34,42 @@ form {
 
 /* Campo de entrada */
 input[type="text"] {
-  padding: 10px;
-  font-size: 1rem;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    flex-grow: 1; /* Ocupa el espacio disponible */
 }
 
-/* Botones */
+/* Estilo de los botones */
 button {
-  padding: 10px;
-  font-size: 1rem;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
 }
-
-/* Contenedor de botones de filtro */
+/* Filtros */
 #filtros {
-  display: flex;
-  justify-content: space-around;
-  margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 20px;
 }
 
-/* Botón de filtro activo */
+#filtros button {
+    background: #ecf0f1; /* Gris claro */
+    color: #34495e; /* Gris oscuro */
+    border-radius: 50px; /* Botones tipo pastilla */
+    padding: 10px 20px;
+}
+
 #filtros button.active {
-  background: #007BFF;
-  color: white;
+    background: #3498db;
+    color: white;
+    font-weight: bold;
 }
-
 /* Lista de tareas */
 #listaTareas {
   list-style: none;
@@ -94,3 +107,29 @@ button {
 #listaTareas li:hover {
     transform: translateY(-3px); /* Levanta un poco la tarjeta */
 }
+
+/* Botón de Agregar */
+form button[type="submit"] {
+    background: #3498db; /* Azul vibrante */
+    color: white;
+    font-weight: bold;
+}
+
+form button[type="submit"]:hover {
+    background: #2980b9;
+    transform: scale(1.05);
+}
+
+/* Botón de Eliminar dentro de la lista */
+#listaTareas li button {
+    background: #e74c3c; /* Rojo para eliminar */
+    color: white;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    border-radius: 5px;
+}
+
+#listaTareas li button:hover {
+    background: #c0392b;
+}
+
