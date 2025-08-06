@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Lista de Tareas</title>
+  <!-- Enlace a la hoja de estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Lista de Tareas</h1>
+
+    <!-- Formulario para ingresar nuevas tareas -->
+    <form id="formulario">
+      <input 
+        type="text" 
+        id="nuevaTarea" 
+        placeholder="Agregar tarea..." 
+        aria-label="Nueva tarea"
+      >
+      <button type="submit">Agregar</button>
+
+      <!-- Filtros para visualizar tareas -->
+      <div id="filtros">
+        <button type="button" id="verTodas" class="active">Todas</button>
+        <button type="button" id="verPendientes">Pendientes</button>
+        <button type="button" id="verCompletadas">Completadas</button>
+      </div>
+    </form>
+
+    <!-- Lista donde se mostrarán las tareas dinámicamente -->
+    <ul id="listaTareas"></ul>
+  </div>
+
+  <!-- Script de JavaScript para la lógica -->
+  <script src="script.js"></script>
+</body>
+</html>

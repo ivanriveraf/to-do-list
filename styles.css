@@ -1,0 +1,83 @@
+/* Estilo general de la página */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+}
+
+/* Estilo del formulario */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Campo de entrada */
+input[type="text"] {
+  padding: 10px;
+  font-size: 1rem;
+}
+
+/* Botones */
+button {
+  padding: 10px;
+  font-size: 1rem;
+}
+
+/* Contenedor de botones de filtro */
+#filtros {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+/* Botón de filtro activo */
+#filtros button.active {
+  background: #007BFF;
+  color: white;
+}
+
+/* Lista de tareas */
+#listaTareas {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Elemento de tarea */
+#listaTareas li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background: #eee;
+  margin-bottom: 5px;
+}
+
+/* Tarea marcada como completada */
+#listaTareas li.completada {
+  text-decoration: line-through;
+  background: #d3d3d3;
+  color: #666;
+}
+
+/* Texto de la tarea */
+#listaTareas li span {
+  flex-grow: 1;
+  margin-left: 10px;
+}
