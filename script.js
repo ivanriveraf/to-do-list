@@ -1,3 +1,22 @@
+document.addEventListener('DOMContentLoaded', () => {
+    cargarTareas();
+    mostrarTareas();
+});
+
+function cargarTareas() {
+    const tareasGuardadas = localStorage.getItem('tareas');
+    if (tareasGuardadas) {
+        tareas = JSON.parse(tareasGuardadas);
+    }
+}
+
+// Funcion guardar tarea 
+
+function guardarTareas() {
+    localStorage.setItem('tareas', JSON.stringify(tareas));
+}
+
+
 // Arreglo que mantiene todas las tareas en memoria
 let tareas = [];
 
@@ -10,6 +29,8 @@ let filtro = 'todas';
  */
 function agregarTarea(texto) {
   const txt = texto.trim();
+  mostrarTareas();
+    guardarTareas();
 
   // Validación: no permitir tareas vacías
   if (!txt) {
@@ -36,6 +57,7 @@ function agregarTarea(texto) {
 function eliminarTarea(id) {
   tareas = tareas.filter(t => t.id !== id);
   mostrarTareas();
+  guardarTareas();
 }
 
 /**
@@ -48,6 +70,7 @@ function toggleCompletada(id) {
     tarea.completada = !tarea.completada;
   }
   mostrarTareas();
+  guardarTareas();
 }
 
 /**
