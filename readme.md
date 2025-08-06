@@ -46,3 +46,18 @@ Este proyecto es una aplicación web desarrollada con **HTML**, **CSS** y **Java
 
 ## 🗂️ Estructura del Proyecto
 
+to-do-list/
+├── index.html # Estructura principal
+├── styles.css # Estilos personalizados
+├── script.js # Lógica de la aplicación
+└── README.md # Información del proyecto
+
+
+---
+
+## 🚀 ¿Cómo usar este proyecto?
+
+1. Clona este repositorio:
+   ```bash
+   git clone https://github.com/ivanriveraf/to-do-list.git
+    
