@@ -1,23 +1,28 @@
-/* Estilo general de la página */
+/* Nuevo estilo general */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Lato:wght@400&display=swap');
+
 body {
-  font-family: Arial, sans-serif;
-  background: #f4f4f4;
-  margin: 0;
-  padding: 0;
+    font-family: 'Lato', sans-serif;
+    background: #eef2f7; /* Un azul claro suave */
+    color: #333;
 }
 
 /* Contenedor principal */
 .container {
-  max-width: 500px;
-  margin: 50px auto;
-  background: #fff;
-  padding: 20px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px; /* Bordes redondeados más pronunciados */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15); /* Sombra más suave y extendida */
 }
 
 /* Título */
 h1 {
-  text-align: center;
+    font-family: 'Poppins', sans-serif;
+    color: #2c3e50; /* Un azul oscuro */
+    text-align: center;
+    margin-bottom: 30px;
 }
 
 /* Estilo del formulario */
@@ -59,14 +64,17 @@ button {
   margin-top: 20px;
 }
 
-/* Elemento de tarea */
+/* Estilo del elemento de tarea */
 #listaTareas li {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px;
-  background: #eee;
-  margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    background: #fff;
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08); /* Sombra para dar efecto de tarjeta */
+    margin-bottom: 10px;
+    transition: transform 0.3s ease; /* Transición suave para el hover */
 }
 
 /* Tarea marcada como completada */
@@ -80,4 +88,9 @@ button {
 #listaTareas li span {
   flex-grow: 1;
   margin-left: 10px;
+}
+
+/* Efecto al pasar el cursor */
+#listaTareas li:hover {
+    transform: translateY(-3px); /* Levanta un poco la tarjeta */
 }
